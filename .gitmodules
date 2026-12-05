@@ -1,0 +1,6 @@
+[submodule "espsdr/firmware/esp-sdr"]
+	path = espsdr/firmware/esp-sdr
+	url = https://github.com/Obaidtanveer1804/esp-sdr
+[submodule "espsdr/web/esp-web-sdr"]
+	path = espsdr/web/esp-web-sdr
+	url = https://github.com/Obaidtanveer1804/esp-web-sdr

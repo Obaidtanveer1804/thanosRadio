@@ -1,0 +1,41 @@
+#ignored files for git
+#python or the testing or plotting files for my own usage and demos also the venvs
+
+.venv/
+__pycache__/
+*.pyc
+
+#data and outputs, will keep one or two for the demos on the git 
+
+captures/
+plots/
+*.bin
+*.npy
+*.png
+*.jpg
+
+
+*.npz
+*.csv
+*.wav
+
+
+build/
+*.elf
+*.hex
+*.map
+*.o
+*.d
+sdkconfig.old
+managed_components/
+
+.env
+*.key
+*.pem
+secrets.*
+
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
